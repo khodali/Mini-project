@@ -1,5 +1,5 @@
 This repository contains two projects built during
-Algorithms & Problem-Solving – Level 2 course.
+Algorithms & Problem-Solving  course.
 
 Projects:
 1. Math Quiz Game
