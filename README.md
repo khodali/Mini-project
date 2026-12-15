@@ -1,6 +1,1 @@
-This repository contains two projects built during
-Algorithms & Problem-Solving  course.
-
-Projects:
-1. Math Quiz Game
-2. Rock Paper Scissors Game
+This repository contains small projects and experiments i build while learning new things and improving my programming skills
